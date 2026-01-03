@@ -1,0 +1,44 @@
+        *{
+            margin: 0;
+            text-align: center;
+        }
+        .profile {
+            margin-top: 30px;
+            /* background-color: black; */
+            color: rgb(0, 135, 253);
+            text-align: center;
+        }
+        .name {
+            color: blue;
+            font-size: 30px;
+        }
+        .image {
+            width: 50px;
+            height: 50px;
+            border: 1px solid;
+            border-radius: 100px;
+            box-shadow: 0px 0px 10px rgb(205, 206, 207) ;
+
+        }
+
+        .About {
+            margin-top: 20px;
+        }
+
+        .About h2 {
+            font-size: 25px;
+            color: rgb(0, 9, 138);
+            background-color: beige;
+            border: 10px 15px;
+            border-radius: 50px;
+        }
+
+        .About p {
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+            color: rgb(255, 140, 0);
+        }
+        
+        .Skills {
+            margin-top: 20px;
+            background-color: cadetblue;
+        }
